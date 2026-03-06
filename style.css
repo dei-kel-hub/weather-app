@@ -1,0 +1,144 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: linear-gradient(135deg, #1a0533, #3d1a6e, #7b2d00);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: sans-serif;
+}
+
+#container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+  max-width: 400px;
+  padding: 20px;
+}
+
+h1 {
+  color: white;
+  font-size: 28px;
+}
+
+#search {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+}
+
+#city-input {
+  flex: 1;
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: rgba(255,255,255,0.1);
+  color: white;
+  outline: none;
+}
+
+#city-input::placeholder {
+  color: #dbb;
+}
+
+#search-btn {
+  padding: 12px 20px;
+  font-size: 16px;
+  background-color: #ff6b35;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.1s;
+}
+
+#search-btn:hover {
+  background-color: #e05520;
+}
+
+#weather-card {
+  background-color: rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  padding: 24px;
+  width: 100%;
+  color: white;
+  text-align: center;
+  box-shadow: 0 0 30px rgba(0,0,0,0.3);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#city-name {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+#temperature {
+  font-size: 48px;
+  font-weight: bold;
+  color: #ffb347;
+}
+
+#description {
+  font-size: 18px;
+  text-transform: capitalize;
+  color: #ffd9b0;
+}
+
+#humidity, #wind {
+  font-size: 15px;
+  color: #eee;
+}
+
+#error-msg {
+  color: #ffb347;
+  font-size: 16px;
+}
+
+.hidden {
+  display: none;
+}
+
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 22px;
+  }
+
+  #city-input {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  #search-btn {
+    padding: 10px 14px;
+    font-size: 14px;
+  }
+
+  #temperature {
+    font-size: 36px;
+  }
+
+  #city-name {
+    font-size: 20px;
+  }
+
+  #description {
+    font-size: 15px;
+  }
+
+  #container {
+    padding: 16px;
+    gap: 16px;
+  }
+}
